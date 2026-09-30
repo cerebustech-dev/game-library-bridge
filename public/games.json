@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "snapshot_version": 22,
-  "generated_at": "2026-09-14T05:26:48Z",
-  "content_hash": "sha256:e766eae489f85f2509a7e734fb1b623d3b5ccc8b60b85e5fef49b53d42e4849b",
+  "snapshot_version": 23,
+  "generated_at": "2026-09-30T05:28:45Z",
+  "content_hash": "sha256:a0a14d4583f1fe95fef814a0d0a78cfdbad5e4a89e991430aa2105bff1c8c900",
   "identity": {
     "steam_id": "76561197970928054",
     "itad_user": "arcca"
@@ -10,21 +10,21 @@
   "sources": {
     "steam": {
       "status": "ok",
-      "fetched_at": "2026-09-14T05:26:46Z",
+      "fetched_at": "2026-09-30T05:28:43Z",
       "count": 123,
       "via": "steam-web-api",
       "error": null
     },
     "itad_collection": {
       "status": "ok",
-      "fetched_at": "2026-09-14T05:26:48Z",
+      "fetched_at": "2026-09-30T05:28:44Z",
       "count": 115,
       "via": "json-api",
       "error": null
     },
     "itad_waitlist": {
       "status": "ok",
-      "fetched_at": "2026-09-14T05:26:48Z",
+      "fetched_at": "2026-09-30T05:28:45Z",
       "count": 9,
       "via": "json-api",
       "error": null
@@ -1461,8 +1461,8 @@
       ]
     },
     {
-      "title": "The Witcher 3: Wild Hunt - Complete Edition",
-      "normalized_title": "the witcher 3 wild hunt complete edition",
+      "title": "The Witcher 3: Wild Hunt — Remastered",
+      "normalized_title": "the witcher 3 wild hunt remastered",
       "steam_appid": 292030,
       "itad_id": null,
       "itad_slug": null,
