@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "snapshot_version": 23,
-  "generated_at": "2026-09-30T05:28:45Z",
-  "content_hash": "sha256:a0a14d4583f1fe95fef814a0d0a78cfdbad5e4a89e991430aa2105bff1c8c900",
+  "snapshot_version": 24,
+  "generated_at": "2026-10-23T05:26:18Z",
+  "content_hash": "sha256:1d293cc96a7acca0359b2d776df3b30dd251cc98c03c8303aee90dcf4ff3d5f3",
   "identity": {
     "steam_id": "76561197970928054",
     "itad_user": "arcca"
@@ -10,21 +10,21 @@
   "sources": {
     "steam": {
       "status": "ok",
-      "fetched_at": "2026-09-30T05:28:43Z",
+      "fetched_at": "2026-10-23T05:26:17Z",
       "count": 123,
       "via": "steam-web-api",
       "error": null
     },
     "itad_collection": {
       "status": "ok",
-      "fetched_at": "2026-09-30T05:28:44Z",
+      "fetched_at": "2026-10-23T05:26:18Z",
       "count": 115,
       "via": "json-api",
       "error": null
     },
     "itad_waitlist": {
       "status": "ok",
-      "fetched_at": "2026-09-30T05:28:45Z",
+      "fetched_at": "2026-10-23T05:26:18Z",
       "count": 9,
       "via": "json-api",
       "error": null
@@ -1324,7 +1324,7 @@
       "steam_appid": 2075800,
       "itad_id": "01964d1d-d815-72b0-b6fc-74f5633798cd",
       "itad_slug": "star-wars-zero-company",
-      "playtime_minutes": 502,
+      "playtime_minutes": 727,
       "added_at": "2026-09-04T05:11:00Z",
       "sources": [
         "steam",
