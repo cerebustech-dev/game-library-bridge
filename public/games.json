@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "snapshot_version": 25,
-  "generated_at": "2026-12-01T05:26:02Z",
-  "content_hash": "sha256:6ef7a9d1d5f60a41f865c03ea11617a88f081985e5493aa45f2d5b7c6fc2e8e3",
+  "snapshot_version": 26,
+  "generated_at": "2026-12-11T05:23:41Z",
+  "content_hash": "sha256:b2913438610e46962e0bec8c4689e5e073774a1a72d7d727ee06d57b67f5cf9e",
   "identity": {
     "steam_id": "76561197970928054",
     "itad_user": "arcca"
@@ -10,27 +10,27 @@
   "sources": {
     "steam": {
       "status": "ok",
-      "fetched_at": "2026-12-01T05:26:00Z",
+      "fetched_at": "2026-12-11T05:23:40Z",
       "count": 123,
       "via": "steam-web-api",
       "error": null
     },
     "itad_collection": {
       "status": "ok",
-      "fetched_at": "2026-12-01T05:26:02Z",
+      "fetched_at": "2026-12-11T05:23:41Z",
       "count": 115,
       "via": "json-api",
       "error": null
     },
     "itad_waitlist": {
       "status": "ok",
-      "fetched_at": "2026-12-01T05:26:02Z",
+      "fetched_at": "2026-12-11T05:23:41Z",
       "count": 9,
       "via": "json-api",
       "error": null
     }
   },
-  "owned_count": 130,
+  "owned_count": 131,
   "waitlisted_count": 9,
   "owned": [
     {
@@ -177,14 +177,25 @@
     {
       "title": "BioShock Infinite",
       "normalized_title": "bioshock infinite",
-      "steam_appid": 8870,
+      "steam_appid": null,
       "itad_id": "018d937e-f877-71b3-aba5-8ff11818cd0b",
       "itad_slug": "bioshock-infinite",
       "playtime_minutes": 3,
       "added_at": "2026-07-14T23:46:48Z",
       "sources": [
-        "steam",
         "itad_collection"
+      ]
+    },
+    {
+      "title": "BioShock Infinite: Legacy Edition",
+      "normalized_title": "bioshock infinite legacy edition",
+      "steam_appid": 8870,
+      "itad_id": null,
+      "itad_slug": null,
+      "playtime_minutes": 3,
+      "added_at": null,
+      "sources": [
+        "steam"
       ]
     },
     {
