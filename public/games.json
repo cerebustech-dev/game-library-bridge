@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "snapshot_version": 27,
-  "generated_at": "2026-12-19T05:18:17Z",
-  "content_hash": "sha256:6ef7a9d1d5f60a41f865c03ea11617a88f081985e5493aa45f2d5b7c6fc2e8e3",
+  "snapshot_version": 28,
+  "generated_at": "2026-12-27T05:18:23Z",
+  "content_hash": "sha256:78c11502a6ee8eee9034145e04468c8adea937cd3e8cf3d3fc754ace14c5a880",
   "identity": {
     "steam_id": "76561197970928054",
     "itad_user": "arcca"
@@ -10,27 +10,27 @@
   "sources": {
     "steam": {
       "status": "ok",
-      "fetched_at": "2026-12-19T05:18:16Z",
-      "count": 123,
+      "fetched_at": "2026-12-27T05:18:22Z",
+      "count": 125,
       "via": "steam-web-api",
       "error": null
     },
     "itad_collection": {
       "status": "ok",
-      "fetched_at": "2026-12-19T05:18:17Z",
-      "count": 115,
+      "fetched_at": "2026-12-27T05:18:23Z",
+      "count": 117,
       "via": "json-api",
       "error": null
     },
     "itad_waitlist": {
       "status": "ok",
-      "fetched_at": "2026-12-19T05:18:17Z",
+      "fetched_at": "2026-12-27T05:18:23Z",
       "count": 9,
       "via": "json-api",
       "error": null
     }
   },
-  "owned_count": 130,
+  "owned_count": 132,
   "waitlisted_count": 9,
   "owned": [
     {
@@ -818,6 +818,19 @@
       ]
     },
     {
+      "title": "Kingdom Come: Deliverance II",
+      "normalized_title": "kingdom come deliverance ii",
+      "steam_appid": 1771300,
+      "itad_id": "018ef26b-9580-704e-a69c-edeee70cfea5",
+      "itad_slug": "kingdom-come-deliverance-ii",
+      "playtime_minutes": 0,
+      "added_at": "2026-12-26T11:50:52Z",
+      "sources": [
+        "steam",
+        "itad_collection"
+      ]
+    },
+    {
       "title": "Kingdoms of Amalur: Re-Reckoning",
       "normalized_title": "kingdoms of amalur re reckoning",
       "steam_appid": 1041720,
@@ -1404,6 +1417,19 @@
       "itad_slug": "the-banner-saga-3",
       "playtime_minutes": 0,
       "added_at": "2026-07-14T23:46:48Z",
+      "sources": [
+        "steam",
+        "itad_collection"
+      ]
+    },
+    {
+      "title": "The Blood of Dawnwalker",
+      "normalized_title": "the blood of dawnwalker",
+      "steam_appid": 3751260,
+      "itad_id": "019750fa-a19b-70f6-a48e-63dc66f0b167",
+      "itad_slug": "the-blood-of-dawnwalker",
+      "playtime_minutes": 0,
+      "added_at": "2026-12-26T11:50:52Z",
       "sources": [
         "steam",
         "itad_collection"
