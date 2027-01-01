@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "snapshot_version": 30,
-  "generated_at": "2026-12-31T05:18:56Z",
-  "content_hash": "sha256:bb18ead761b782559cd5820fe2fc4362080e6774a4b226598af7b3cb0bfb7ee9",
+  "snapshot_version": 31,
+  "generated_at": "2027-01-01T05:20:10Z",
+  "content_hash": "sha256:1b32cc483fcfb7be94ae88f36bbfd667b36df12e5dd96fb944ee762211bd45e2",
   "identity": {
     "steam_id": "76561197970928054",
     "itad_user": "arcca"
@@ -10,21 +10,21 @@
   "sources": {
     "steam": {
       "status": "ok",
-      "fetched_at": "2026-12-31T05:18:54Z",
+      "fetched_at": "2027-01-01T05:20:08Z",
       "count": 125,
       "via": "steam-web-api",
       "error": null
     },
     "itad_collection": {
       "status": "ok",
-      "fetched_at": "2026-12-31T05:18:56Z",
+      "fetched_at": "2027-01-01T05:20:10Z",
       "count": 117,
       "via": "json-api",
       "error": null
     },
     "itad_waitlist": {
       "status": "ok",
-      "fetched_at": "2026-12-31T05:18:56Z",
+      "fetched_at": "2027-01-01T05:20:10Z",
       "count": 9,
       "via": "json-api",
       "error": null
@@ -386,7 +386,7 @@
       "steam_appid": 2592160,
       "itad_id": "018d937f-1eb6-7316-914d-e5d9505ed817",
       "itad_slug": "dispatch",
-      "playtime_minutes": 170,
+      "playtime_minutes": 295,
       "added_at": "2026-07-14T23:46:48Z",
       "sources": [
         "steam",
